@@ -1,0 +1,9 @@
+langchain
+langgraph
+langchain-groq
+chromadb
+sentence-transformers
+fastapi
+uvicorn
+sqlalchemy
+python-dotenv
